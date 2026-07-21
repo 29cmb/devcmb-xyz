@@ -72,7 +72,7 @@ export default function ProjectsPage() {
 
     return <Window w={800} h={700} title="Projects" icon="/projects.png">
         <div className="w-full mx-auto overflow-x-hidden overflow-y-scroll">
-            <div className="flex flex-col w-full mx-auto my-5 overflow-x-hidden overflow-y-scroll">
+            <div className="flex flex-col w-full mx-auto my-5 overflow-x-hidden">
                 {Object.entries(projects).map((entry, index) => {
                     return <div key={index} className="flex flex-col gap-2">
                         <p className="font-black text-4xl text-center m-4">{entry[0]}</p>
