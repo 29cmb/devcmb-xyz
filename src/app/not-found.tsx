@@ -14,10 +14,6 @@ export default function NotFoundPage() {
             <p className="text-4xl">404</p>
             <p>That doesn't seem to exist</p>
             <p className="text-[12px] text-gray-600 wrap-normal">{messages[Math.floor(Math.random() * messages.length)]}</p>
-            <br/>
-            <div className="mx-auto">
-                <ExternalLink title="Go Home" link="/"/>
-            </div>
         </div>
     </Window>
 }
