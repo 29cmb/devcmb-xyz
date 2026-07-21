@@ -1,6 +1,7 @@
 import Image from "next/image"
 import Window from "@/components/Window"
 import ImageSection, { ImageList } from "@/components/ImageSection";
+import ExternalLink from "@/components/ExternalLink";
 
 export default function Home() {
   const languages: ImageList = [
@@ -89,9 +90,9 @@ export default function Home() {
     },
   ]
 
-  return <Window title={"Home"} icon={"/home.png"} h={800} w={900}>
-    <div className="inline-flex flex-col mx-auto w-165 gap-5">
-      <div className="flex flex-row gap-x-10 mt-10 w-full">
+  return <Window title={"Home"} icon={"/home.png"} h={720} w={900}>
+    <div className="inline-flex flex-col m-auto w-165 gap-5">
+      <div className="flex flex-row gap-x-10 w-full">
         <div className="relative inline-block z-1 w-50">
           <Image src={"/icon_green.png"} width={200} height={200} alt={"Icon"} className="border-2 border-[#00ff00]"/>
         </div>
@@ -106,19 +107,11 @@ export default function Home() {
       <ImageSection header="Many Languages" images={languages}/>
       <ImageSection header="Many Frameworks" images={frameworks}/>
 
-      <div className="flex flex-row mx-auto">
-        {/* TODO: Add projects page */}
-        <a className="text-[#00ff00] underline text-2xl" href="/projects">Projects</a>
-      </div>
-
-      <div className="flex flex-row gap-5 mx-auto">
-        <SocialIcon location="https://github.com/29cmb" imgSrc="/social/github.png" imgAlt="Github"/>
-        <SocialIcon location="https://x.com/DevCmb" imgSrc="/social/twitter.png" imgAlt="Twitter"/>
+      <div className="flex flex-row mx-auto gap-3">
+        <ExternalLink link="/projects" title="Projects"/>
+        <ExternalLink link="https://github.com/29cmb" title="Github"/>
+        <ExternalLink link="https://x.com/DevCmb" title="Twitter"/>
       </div>
     </div>
   </Window>
-}
-
-function SocialIcon({ location, imgSrc, imgAlt }: { location: string, imgSrc: string, imgAlt: string}) {
-  return <a href={location}><Image src={imgSrc} width={50} height={50} alt={imgAlt} className="hover:scale-120 transition-all"/></a>
 }

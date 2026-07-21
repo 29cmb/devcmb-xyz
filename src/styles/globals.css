@@ -5,3 +5,7 @@ body {
   color: white;
   font-family: var(--font-jetbrains-mono)
 }
+
+* {
+  scrollbar-color: #00ff00 transparent;
+}
