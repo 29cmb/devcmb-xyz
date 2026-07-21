@@ -44,7 +44,7 @@ export default function ProjectsPage() {
                 name: "Cooker",
                 image: "/icon_green.png", // TODO: Give cooker an icon
                 link: "https://wally.run/package/29cmb/cooker?version=1.2.1",
-                description: "A simple yet effective game creation framework with module lifecycle and access saftey in mind."
+                description: "A simple yet effective game creation framework with module lifecycle and access safety in mind."
             },
             {
                 name: "Platinum Minigames",
