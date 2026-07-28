@@ -51,7 +51,7 @@ export default function ProjectsPage() {
                 collaboration: "Nibbl_z, DanaHuman",
                 image: "https://tr.rbxcdn.com/180DAY-b9ffccb9134eb96fdc0e530a22e94a3d/512/512/Image/Webp/noFilter",
                 link: "https://www.roblox.com/games/6132510146/Platinum-Minigames",
-                description: "A totally original concept where you play a series of minigames seperated by a short intermission. Don't play this game."
+                description: "A totally original concept where you play a series of minigames separated by a short intermission. Don't play this game."
             }
         ],
         Other: [
