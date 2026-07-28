@@ -11,7 +11,7 @@ export default function ProjectsPage() {
                 collaboration: "Nibbl_z, TheMasked_Panda, MatMart",
                 image: "/tree_tumble_icon.png",
                 link: "https://github.com/CmbsMinecraftPlugins/TreeTumblers",
-                description: "An MCC-styled Minecraft event server plugin with a unqiue set of games for 8 teams of 4 to play through. After all the games are done, the top 2 teams face off in a finale game to determine the best among them."
+                description: "An MCC-styled Minecraft event server plugin with a unique set of games for 8 teams of 4 to play through. After all the games are done, the top 2 teams face off in a finale game to determine the best among them."
             },
             {
                 name: "Gnome",
