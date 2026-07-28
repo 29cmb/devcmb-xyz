@@ -38,7 +38,7 @@ export default function ProjectsPage() {
                 collaboration: "Nibbl_z, DanaHuman",
                 image: "https://tr.rbxcdn.com/180DAY-8bd62f732efeb4f8c9081c05c5caa7da/512/512/Image/Webp/noFilter",
                 link: "https://www.roblox.com/games/13146174045/Kaboom-Kompetition",
-                description: "A destruction simiular paired with competition. Use your rocket launcher and timebomb to destroy the map while fighting everyone else in the process. Play to win, kill, climb leaderboards, or anything in between."
+                description: "A destruction simulator paired with competition. Use your rocket launcher and timebomb to destroy the map while fighting everyone else in the process. Play to win, kill, climb leaderboards, or anything in between."
             },
             {
                 name: "Cooker",
